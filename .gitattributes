@@ -1,0 +1,11 @@
+# Normalize line endings — this repo is text (HTML/CSS/Markdown) end to end.
+* text=auto eol=lf
+
+# Binary assets, should any land here (logos, reference PDFs)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
