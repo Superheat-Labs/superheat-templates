@@ -27,14 +27,17 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Geist:wght@300;400;500&family=Press+Start+2P&display=swap" rel="stylesheet">
 <style>
   :root{
-    --orange:#FF5500; --ink:#1F1F1F; --paper:#FFFFFF;
-    --gray:#767676; --card:#F0F0F0; --line:#E0E0E0;
-    --font-sans:'Geist',system-ui,sans-serif;
-    --font-mono:'DM Mono',monospace;
+    --orange:#FF5500; --orange-deep:#F24820;
+    --ink:#1F1F1F; --ink-2:#1F1F1F; --paper:#FFFFFF;   /* whitepaper overrides --ink to the softer 1F1F1F */
+    --gray:#767676; --gray-2:#A8A8A8;
+    --card:#F0F0F0; --card-dark:#1A1A1A; --line:#E0E0E0; --line-dark:#2A2A2A;
+    --font-sans:'Geist',system-ui,-apple-system,sans-serif;
+    --font-mono:'DM Mono',ui-monospace,monospace;
     --font-pixel:'Press Start 2P',monospace;
   }
   *{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
-  body{font-family:var(--font-sans);font-weight:300;color:var(--ink);background:#888;font-size:9.4pt;line-height:1.52;}
+  html{scroll-behavior:smooth;}
+  body{font-family:var(--font-sans);font-weight:300;color:var(--ink-2);background:#888;font-size:9.4pt;line-height:1.52;}
   @page{size:8.5in 11in;margin:0;}
   .page{width:8.5in;height:11in;background:var(--paper);padding:.78in .85in .95in;page-break-after:always;position:relative;overflow:hidden;margin:0 auto;}
   @media screen{.page{margin:16px auto;box-shadow:0 2px 14px rgba(0,0,0,.25);}}
